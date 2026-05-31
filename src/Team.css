@@ -1,0 +1,164 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.team{
+    height: 480vh;
+    width: 100%;
+    background-color: rgb(36, 9, 9);
+    /* color: rgb(0, 0, 0); */
+}
+.team .s1 {
+    height: 96%;
+    width: 100%;
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.team .ani{
+    height: 100%;
+    width: 70%;
+    /* border: 2px solid whitesmoke; */
+    display: flex;
+    justify-content: space-evenly;
+    align-items: start;
+    flex-wrap: wrap;
+}
+.team .ani .our{
+    height: 4%;
+    width: 100%;
+    /* border: 2px solid blue; */
+    color: rgb(183, 165, 93);
+    font-size: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.team .s1 .ani .pic{
+    height: 14%;
+    width: 40%;
+    /* border: 2px solid brown; */
+    box-shadow: rgb(255, 255, 255) 0px 2px 4px, rgba(255, 255, 255) 0px 7px 13px -3px, rgba(255, 255, 255) 0px -3px 0px inset;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    z-index: 0;
+}
+.team .s1 .ani .p1{
+    background-image: url("https://ntvb.tmsimg.com/assets/assets/74682_v9_bb.jpg?w=360&h=480");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+.team .s1 .ani .p2{
+    background-image: url("https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcTzN2vFSqnd3gFpBbBVCFMx8dpVZ2kNRfQ_TYRC3NBh-iayxYX8CDy0O7yMWE3MBlAMtwxcUF2YnZzv1Ek");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+.team .s1 .ani .p3{
+    background-image: url("https://assets.newsweek.com/wp-content/uploads/2025/08/2140782-pn.jpg?width=320&height=180&quality=60?width=120&height=68&quality=60");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+.team .s1 .ani .p4{
+    background-image: url("https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcRWKSaazFtS_pxK8uRpMVZyNdLNkYTN-pEq8gCrS0QyUZtu4dSs711UWjYCQKe88978BBVU4YNzV74HVjk");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+.team .s1 .ani .p5{
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/JohnRatzenberger08RIIFF.jpg/250px-JohnRatzenberger08RIIFF.jpg");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+.team .s1 .ani .p6{
+    background-image: url("https://static.tvtropes.org/pmwiki/pub/images/joe_ranft.jpg");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+.team .s1 .ani .p7{
+    background-image: url("https://m.media-amazon.com/images/M/MV5BMjE5MTg3MjcxNl5BMl5BanBnXkFtZTcwMTU4MzA1Mw@@._V1_FMjpg_UX1000_.jpg");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+.team .s1 .ani .p8{
+    background-image: url("https://images.prismic.io/cesium/e486320b-52e4-4ce6-a352-591ecde7558c_guido_quaroni.webp?auto=compress,format");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+.team .s1 .ani .p9{
+    background-image: url("https://pagesix.com/wp-content/uploads/sites/3/2018/09/tim-allen.jpg?quality=75&strip=all&w=1024");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+.team .s1 .ani .p10{
+    background-image: url("https://globalnews.ca/wp-content/uploads/2019/03/katherine-helmond.jpg?quality=65&strip=all");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+.team .s1 .ani .p11{
+    background-image: url("https://resizing.flixster.com/pyN6FRdY-w7xuYry2naElpbzhEc=/fit-in/352x330/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/277_v9_ba.jpg");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+.team .s1 .ani .p12{
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTePfDDUGber6uB0JUo_C8HMynJzom8KKU3sWN0YDK0JbQG-2hKJKkx123Dp3aO3P2w4-25qdy81nHRE_aruAEWsdJtcqd0XjlPOKkz3Q&s=10");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+.team .s1 .ani .pic .txt{
+    height: 100%;
+    width: 100%;
+    /* border: 2px solid springgreen; */
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: start;
+    opacity: 0;
+    padding-left: 10px ;
+    
+}
+.team .s1 .ani .pic:hover::after{
+    content: "";
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    transition: 2s;
+    background-color: rgba(0, 0, 0, 0.605);  
+        
+}
+.team .s1 .ani .pic .txt:hover{
+    opacity: 1;
+    z-index: 1;
+    transition: 3s;
+}
+.team .s1 .ani .pic img{
+    height: 100%;
+    width: 100%;
+}
+
+.team .s2{
+    height: 4%;
+    width: 100%;
+    /* border: 2px solid white; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.team .s2 .car{
+    height: 100%;
+    width: 15%;
+    /* border: 2px solid aquamarine; */
+    background-color: transparent;
+    background-image: url("./5bbc0cba4f5e7-removebg-preview.png");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
